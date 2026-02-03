@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epsilon Official - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 800px;
+            text-align: center;
+            padding: 30px;
+            background: rgba(30, 41, 59, 0.8);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .logo-container {
+            margin-bottom: 25px;
+        }
+        
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #3b82f6;
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+            transition: transform 0.5s;
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #60a5fa, #3b82f6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        h2 {
+            font-size: 1.2rem;
+            color: #cbd5e1;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+        
+        .name {
+            font-size: 1.8rem;
+            color: #3b82f6;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+        
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #e2e8f0;
+            padding: 0 20px;
+        }
+        
+        .highlight {
+            color: #fbbf24;
+            font-weight: 600;
+        }
+        
+        .social-media {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .social-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #cbd5e1;
+            transition: all 0.3s;
+            width: 100px;
+        }
+        
+        .social-item:hover {
+            color: #3b82f6;
+            transform: translateY(-5px);
+        }
+        
+        .social-icon {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+            background: rgba(30, 41, 59, 0.9);
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #475569;
+            transition: all 0.3s;
+        }
+        
+        .social-item:hover .social-icon {
+            background: rgba(59, 130, 246, 0.1);
+            border-color: #3b82f6;
+        }
+        
+        .social-name {
+            font-size: 0.9rem;
+        }
+        
+        .coming-soon {
+            font-size: 0.8rem;
+            color: #94a3b8;
+            margin-top: 5px;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 0.9rem;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .description {
+                padding: 0 10px;
+                font-size: 1rem;
+            }
+            
+            .social-media {
+                gap: 15px;
+            }
+            
+            .social-item {
+                width: 85px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Epsilon Official Logo" class="logo">
+        </div>
+        
+        <h1>Epsilon Official</h1>
+        <h2>Digital Portfolio</h2>
+        
+        <div class="name">Nama: Azkaaa</div>
+        
+        <p class="description">
+            Seorang <span class="highlight">programmer muda</span> yang sedang mendalami dunia coding dengan semangat belajar yang tinggi. 
+            Berkomitmen untuk menciptakan hal-hal baru yang inovatif dan bermanfaat melalui teknologi. 
+            Selalu mencari tantangan baru untuk mengembangkan kemampuan dan berkontribusi dalam ekosistem digital.
+        </p>
+        
+        <div class="social-media">
+            <a href="https://www.tiktok.com/@epsilon.official" target="_blank" class="social-item">
+                <div class="social-icon">
+                    <i class="fab fa-tiktok"></i>
+                </div>
+                <div class="social-name">TikTok</div>
+                <div class="coming-soon">Epsilon Official</div>
+            </a>
+            
+            <a href="https://www.facebook.com/OrbixOfficia" target="_blank" class="social-item">
+                <div class="social-icon">
+                    <i class="fab fa-facebook"></i>
+                </div>
+                <div class="social-name">Facebook</div>
+                <div class="coming-soon">Orbix Officia</div>
+            </a>
+            
+            <div class="social-item">
+                <div class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <div class="social-name">Instagram</div>
+                <div class="coming-soon">Segera Hadir</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            &copy; 2023 Epsilon Official. Semua hak cipta dilindungi.
+        </div>
+    </div>
+
+    <script>
+        // Logo Pikachu yang bisa diganti dengan gambar lokal jika perlu
+        const logoImg = document.querySelector('.logo');
+        
+        // Efek interaktif sederhana
+        document.querySelectorAll('.social-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                if (!this.getAttribute('href')) {
+                    e.preventDefault();
+                    alert('Fitur Instagram akan segera tersedia!');
+                }
+            });
+        });
+        
+        // Efek tambahan untuk logo
+        logoImg.addEventListener('mouseenter', function() {
+            this.style.boxShadow = '0 0 30px rgba(255, 204, 0, 0.7)';
+        });
+        
+        logoImg.addEventListener('mouseleave', function() {
+            this.style.boxShadow = '0 0 20px rgba(59, 130, 246, 0.5)';
+        });
+        
+        // Animasi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelector('.container').style.opacity = '0';
+            document.querySelector('.container').style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                document.querySelector('.container').style.transition = 'opacity 0.8s, transform 0.8s';
+                document.querySelector('.container').style.opacity = '1';
+                document.querySelector('.container').style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
